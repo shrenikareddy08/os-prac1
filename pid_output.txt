@@ -1,0 +1,4 @@
+enter the command parent process:4325
+
+enter the commandchild process:4703
+
